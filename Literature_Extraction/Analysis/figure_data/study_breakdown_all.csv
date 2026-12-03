@@ -16,7 +16,7 @@ Hai et al. [61],hai_deep_2025,P065,China,Temperate,Orchard,Ground,HS,Mask,3D/att
 Jiang et al. [66],jiang_apple_2025,P069,China,Temperate,Orchard,Ground,"RGB, LiDAR",Point labels,3D/attr.,Pure ViT,Point Transformer V2,Point transformer,NR,mIoU 94.8†,"P069:res4, p.10",+0.2,,
 Murray et al. [99],murray_individual_2025,P111,Canada,Boreal,Natural,Airborne,LiDAR,Image label,Species,Pure ViT,Dual-stream model: Point Transformer extractor with Metrics Network,Point transformer,NR,F1 70.0†,"P111:res5, p.6",+0.0,,
 Neyns et al. [100],neyns_deep_2025,P106,Germany,Temperate,Urban,Multiple,"MS, LiDAR",Image label,Species,Pure ViT,SAINT,Study-specific designs,NR,F1 73.0,"P106:res1, p.5",,,yes
-Takhtkeshha et al. [115],takhtkeshha_3d_2025,P063,Finland,Boreal,Natural,Airborne,LiDAR,Point labels,3D/attr.,Pure ViT,Point Transformer V3,Point transformer,NR,mIoU 69.1,"P063:res9, p.15",+4.4,,yes
+Takhtkeshha et al. [115],takhtkeshha_3d_2025,P063,Finland,Boreal,Natural,Airborne,LiDAR,Point labels,3D/attr.,Pure ViT,Point Transformer V3,Point transformer,NR,mIoU 85.6†,"P063:res2, p.11",-13.9,,yes
 Xu et al. [137],xu_sk-treepcn_2025,P092,China,Subtropical,Plantation,TLS,LiDAR,Attribute,3D/attr.,Pure ViT,SK-TreePCN,Point transformer,Scratch,RMSE 0.588 cm (DBH),"P092:res4, p.22",,,
 Alshammari and Shahin [31],alshammari_efficient_2022,P008,Saudi Arabia,Mediterranean,Orchard,Multiple,"RGB, MS","Mask, Dot","Det., Crown seg.",Hier. ViT,SwinTU-net,Swin,NR,EF 0.95,"P008:res2, p.11",,,
 Gibril et al. [12],gibril_deep_2022,P011,UAE,Arid,Mixed,UAV,RGB,Mask,"Det., Crown seg.",Hier. ViT,Mask R-CNN with Swin-small-FPN backbone,Swin,FT,AP50 92.1,"P011:res13, p.19",-0.5,Acq.,

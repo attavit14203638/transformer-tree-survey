@@ -212,7 +212,7 @@ P062,model2,DeepForest 1.5.0,cnn_baseline,cnn,False,RetinaNet (ResNet-50),domain
 P062,model3,Detectree2 2.0.1,cnn_baseline,cnn,False,Mask R-CNN,domain_specific,not_reported,,,,,
 P063,model1,KPConv,cnn_baseline,cnn,False,kernel point convolution network,not_reported,not_reported,,,,,
 P063,model2,Superpoint Transformer (SPT),transformer_baseline,hierarchical_vit,True,Superpoint Transformer,not_reported,not_reported,,,,,
-P063,model3,Point Transformer V3 (PTv3),proposed,pure_vit,True,Point Transformer V3,not_reported,not_reported,,,,,
+P063,model3,Point Transformer V3 (PTv3),transformer_baseline,pure_vit,True,Point Transformer V3,not_reported,not_reported,,,,,
 P063,model4,Random forest,other_baseline,classical,False,random forest on point features,not_reported,not_reported,,,,,
 P072,model1,CPH-Fmnet,proposed,cnn_transformer_hybrid,True,pre-trained ViT with CPHFPN and 3D U-Net,imagenet,not_reported,,,,,
 P072,model2,MVSFormer,transformer_baseline,cnn_transformer_hybrid,True,pre-trained ViT with multi-view stereo network,not_reported,not_reported,,,,,

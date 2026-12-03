@@ -138,6 +138,14 @@ proposes; if it proposes none, that of its best-scoring transformer on its prefe
 score, the most frequent family among the transformers it uses. Result for the 132 studies: 93 by a proposed transformer, 29 by
 the best-scoring transformer baseline and 10 by the transformer used; Pure ViT 19, Hierarchical ViT 38, CNN-transformer hybrid 52, foundation model 19, vision-language model 4.
 
+### Version alignment applied on 2026-12-03
+
+A bibliographic and version audit against the 2017 to 2025 date rule identified three version cases and one incomplete author list:
+- P063 (Takhtkeshha et al.): replaced the 2026 PFG journal issue (vol. 94, published online December 2025) with the eligible 8 July 2025 preprint (`arXiv:2507.08025v1`). Re-extracted from v1 (`scripts/B02/P063.py`, `legacy_tags.py`, `datasets.csv` key `espoonlahti_forest_ms_lidar`). Because the six-class mIoU in Fig. 7 (p. 11) averages ground and low vegetation, trunk IoU (the first eligible tree component, protocol 6.3) is the primary endpoint: KPConv 79.10, PTv3 65.16, SPT 51.02, RF 31.58 (PTv3 minus KPConv = -13.94 pp, baseline-only role). Table 3's KPConv trunk IoU of 79.09 is recorded as a value choice (`cf1`, rule V1a). Passes `corpus.py check`, `verify.py`, `linkcheck.py`, `pagecheck.py` and `metriccheck.py` (all 12 Fig. 7 image values visually confirmed; 11 of 12 also matched by `ocrcheck.py`). Study family remains Pure ViT (PTv3), with basis now `best-scoring transformer (baseline only)` (92 proposed, 30 baseline, 10 used across the 132 studies).
+- P075 (He et al.): replaced the April 2026 arXiv v3 PDF with the eligible 15 May 2025 arXiv v2 PDF (`arXiv:2505.03093v2`, *Estimating the Diameter at Breast Height of Trees in a Forest With a Single 360° Camera*) and pinned the bibliography and registry to v2 (updating author spellings to Zachary Osman and Nitant Rai). All 32 extracted results (24 Table II R-squared cells on p. 7 and 8 Fourier relative errors on pp. 7 to 8) match v2 exactly; all B06 checks pass.
+- P012 (Shendryk and Vilas): published online 1 December 2025 with volume year 2026 (*Scientific Reports* 16:719). Retained in the corpus (133 reports, 132 studies) by author decision.
+- P001 (Shanableh et al.): restored the three missing final authors (Mohammed Abdulraheem Almarzouqi, Nedal Salem Alafayfeh and Simon Zerisenay Ghebremeskel) and volume `X-G-2025` in the bibliography.
+
 ### Author cross-check (next step)
 
 `Scripts/extraction/crosscheck.py sample` drew 200 recorded numbers at random (seed 20261014) into

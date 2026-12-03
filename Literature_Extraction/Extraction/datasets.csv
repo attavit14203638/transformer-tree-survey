@@ -9,6 +9,7 @@ canatree100,"CanaTree100 (Quebec forest video frames)",public,,
 deadtrees_earth,"deadtrees.earth crowd-sourced aerial orthophotos with manual standing deadwood labels (434 labelled orthophotos, 1 to 28 cm, all forest biomes)",public,https://deadtrees.earth/,
 denmark_aerial_trees,"Denmark aerial individual-tree dataset (Gominski et al.)",public,,
 detectree2_malaysia,"Detectree2 released data (Danum, Sepilok East, Sepilok West)",public,,
+espoonlahti_forest_ms_lidar,"Forest MS-LiDAR benchmark dataset (Espoonlahti, Finland; four natural forest plots, 9,601,494 labelled points)",public,,Stated as publicly available upon acceptance in arXiv:2507.08025v1; no dataset URL in preprint
 finnforest3,"FinnForest 3.0",public,,
 flickrtree100,"FlickrTree100",public,,
 flickrtree110k,"FlickrTree110K (unlabelled)",public,,
@@ -16,7 +17,6 @@ for_instance_v1,"FOR-instance UAV laser scanning benchmark (Puliti et al. 2023; 
 for_instance_v2,"FOR-instanceV2",public,https://bxiang233.github.io/FF3D/,
 forest_health_uav_p149,"UAV forest images with XML bounding boxes and four health classes, used by P149 (45,023 samples)",other,,Source dataset not identified (Table IV cites high-resolution annotated forest images [3])
 forestsemantic_evo,"ForestSemantic (Evo, Finland: six TLS plots with tree, stem and branch annotations; Liang et al. 2024)",public,https://zenodo.org/records/15080627,
-forestsemantic_ms,"ForestSemantic-MS",public,https://doi.org/10.5281/zenodo.17172162,
 gbs_leaf_wood,"GBS graph-based leaf-wood separation dataset of single trees from tropical, temperate and boreal regions",public,,
 gro_single_tree_lidar,"GRO single-tree LiDAR images",public,,
 isprs_itc_contest,"ISPRS Individual Tree Crown Segmentation contest dataset (11 sub-datasets)",public,,

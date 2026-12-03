@@ -89,7 +89,10 @@ _p("P058", "species_classification", "instance_mask", split="validation", ds={"d
 _p("P060", "crown_segmentation", "instance_mask", ds={"dataset1": "own_p060_black_forest"})
 _p("P062", "detection", "object", primary=[{"ds": "dataset2"}], tr="object",
    ds={"dataset1": "neon_treeevaluation", "dataset2": "detectree2_malaysia"})
-_p("P063", "component_segmentation", "point", primary=[{"loc": "Table 5"}], ds={"dataset1": "forestsemantic_ms"})
+_p("P063", "component_segmentation", "point", primary=[{"loc": "Figure 7", "metric": {"iou"}}],
+   ds={"dataset1": "espoonlahti_forest_ms_lidar"},
+   cf=[("res1.value", "79.09", "%", 13, "Table 3", "+SWIR + NIR + Green 98.61 93.20 79.09 57.85 97.27 87.58 85.60 83.54 89.43 97.68",
+        "V1a", "Figure 7 (the four-model comparison) prints 79.10 for KPConv trunk IoU; Table 3 (KPConv spectral ablation) prints 79.09")])
 _p("P072", "attribute_estimation", "tree", attribute="dbh", primary=[{"set": "sample plot 1"}], ds={"dataset1": "own_p072_beijing_plots"})
 _p("P074", "component_segmentation", "pixel", split="validation",
    res=[({"items": {"res7"}}, dict(task="attribute_estimation", level="tree", attribute="stem_volume"))],

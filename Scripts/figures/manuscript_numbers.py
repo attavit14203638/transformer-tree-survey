@@ -272,12 +272,14 @@ def rq1():
                    bool(((main.q1 <= 0) & (main.q3 >= 0)).all())))
     keys = bib_key()
     out = c[c.outlier].assign(key=lambda d: d.paper_id.map(keys) if "paper_id" in d else d.study.map(keys))
-    CLAIMS.append(("RQ1 outliers below the fence are the four studies the text names",
+    CLAIMS.append(("RQ1 outliers below the fence are the seven studies the text names",
                    set(out[out.diff_pp < 0].key) == {"speckenwirth_treesegtoolbox_2024", "chen_zero-shot_2025", "kaviani_tree_2025",
-                                                     "lungo_vaschetti_treepseco_2025"}))
-    CLAIMS.append(("RQ1 outliers above the fence are the five studies the text names",
+                                                     "takhtkeshha_3d_2025", "lungo_vaschetti_treepseco_2025",
+                                                     "xu_fidc-yolo_2025", "li_mrv-yolo_2025"}))
+    CLAIMS.append(("RQ1 outliers above the fence are the seven studies the text names",
                    set(out[out.diff_pp > 0].key) == {"jiang_detection_2025", "dersch_novel_2022", "chen_two-stage_2025",
-                                                     "valicharla_precision_2023", "zhang_parameter-efficient_2025"}))
+                                                     "valicharla_precision_2023", "zhang_parameter-efficient_2025",
+                                                     "xiang_forestformer3d_2025", "zhou_detection_2022"}))
     count("NOutliersRQOne", int(c.outlier.sum()), "RQ1 comparisons outside Tukey's fences", "figure_data/rq1_outliers.csv")
     signed("FenceLowRQOne", lo, "lower Tukey fence of the RQ1 differences (pp)", src)
     signed("FenceHighRQOne", hi, "upper Tukey fence of the RQ1 differences (pp)", src)
@@ -423,7 +425,7 @@ def shared_table(pub, shared):
 
 
 def peft_table(t):
-    """The same-setting comparison of adaptation strategies (manuscript Table 6) and the numbers the text quotes from it."""
+    """The same-setting comparison of adaptation strategies (manuscript Table 4) and the numbers the text quotes from it."""
     pid, ds = t.paper_id.iloc[0], t.dataset_key.iloc[0]
     write(t[["method", "model_name", "training_strategy", "trainable_params_pct", "ap50", "strict", "strict_metric", "page", "location"]], "peft_table")
     full = t[t.training_strategy == "full_fine_tuning"].iloc[0]

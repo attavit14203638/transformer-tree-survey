@@ -44,12 +44,12 @@ NCrossChecked,200,200,extracted values checked by the author against the papers 
 NCrossCheckedCorrect,200,200,sampled values found correct,Literature_Extraction/Extraction/crosscheck/crosscheck_result.json
 NCrossCheckedFinal,189,189,sampled values that belong to the final corpus,Literature_Extraction/Extraction/crosscheck/crosscheck_result.json
 PctErrorBound,1.6,1.6,"one-sided 95% upper bound of the error rate, final corpus, 1 - 0.05^(1/n), in percent",Literature_Extraction/Extraction/crosscheck/crosscheck_result.json
-NResults,2921,"2{,}921","extracted results (values with model, dataset, metric and page)",Literature_Extraction/Extraction/compiled/results.csv
-NPrimaryResults,1316,"1{,}316",results on the main test setting of each paper,Literature_Extraction/Extraction/compiled/results.csv
+NResults,2924,"2{,}924","extracted results (values with model, dataset, metric and page)",Literature_Extraction/Extraction/compiled/results.csv
+NPrimaryResults,1312,"1{,}312",results on the main test setting of each paper,Literature_Extraction/Extraction/compiled/results.csv
 NModels,853,853,extracted models,Literature_Extraction/Extraction/compiled/models.csv
 NTransformerModels,411,411,extracted transformer models,Literature_Extraction/Extraction/compiled/models.csv
-NValueChoices,55,55,recorded choices between two values a paper prints for one result,Literature_Extraction/Extraction/compiled/conflicts.csv
-NComparisonsAll,131,131,"transformer versus non-transformer comparisons recorded, all metrics",Literature_Extraction/Extraction/compiled/comparisons.csv
+NValueChoices,56,56,recorded choices between two values a paper prints for one result,Literature_Extraction/Extraction/compiled/conflicts.csv
+NComparisonsAll,130,130,"transformer versus non-transformer comparisons recorded, all metrics",Literature_Extraction/Extraction/compiled/comparisons.csv
 NTransferPairsAll,184,184,"transfer pairs recorded, complete or not, all metrics",Literature_Extraction/Extraction/compiled/transfer.csv
 NTransformerModelsSized,126,126,transformer models with a reported parameter count (total or trainable),Literature_Extraction/Extraction/compiled/models.csv
 PctTransformerModelsSized,30.7,30.7,share of transformer models with a reported parameter count (126 of 411),Literature_Extraction/Extraction/compiled/models.csv
@@ -110,10 +110,10 @@ NFamVLMInMMXXIV,2,2,studies of family Vision-language model published in 2024,fi
 NFamVLMInMMXXIVWord,2,two,studies of family Vision-language model published in 2024 (in words),figure_data/studies.csv (common.studies)
 NFamVLMInMMXXV,2,2,studies of family Vision-language model published in 2025,figure_data/studies.csv (common.studies)
 NFamVLMInMMXXVWord,2,two,studies of family Vision-language model published in 2025 (in words),figure_data/studies.csv (common.studies)
-NBasisProposed,93,93,studies whose family comes from: proposed transformer,figure_data/studies.csv (common.studies)
-PctBasisProposed,70.5,70.5,share of studies whose family comes from: proposed transformer (93 of 132),figure_data/studies.csv (common.studies)
-NBasisBaseline,29,29,studies whose family comes from: best-scoring transformer (baseline only),figure_data/studies.csv (common.studies)
-PctBasisBaseline,22.0,22.0,share of studies whose family comes from: best-scoring transformer (baseline only) (29 of 132),figure_data/studies.csv (common.studies)
+NBasisProposed,92,92,studies whose family comes from: proposed transformer,figure_data/studies.csv (common.studies)
+PctBasisProposed,69.7,69.7,share of studies whose family comes from: proposed transformer (92 of 132),figure_data/studies.csv (common.studies)
+NBasisBaseline,30,30,studies whose family comes from: best-scoring transformer (baseline only),figure_data/studies.csv (common.studies)
+PctBasisBaseline,22.7,22.7,share of studies whose family comes from: best-scoring transformer (baseline only) (30 of 132),figure_data/studies.csv (common.studies)
 NBasisUsed,10,10,"studies whose family comes from: transformer used, no comparable score",figure_data/studies.csv (common.studies)
 NBasisUsedWord,10,ten,"studies whose family comes from: transformer used, no comparable score (in words)",figure_data/studies.csv (common.studies)
 PctBasisUsed,7.6,7.6,"share of studies whose family comes from: transformer used, no comparable score (10 of 132)",figure_data/studies.csv (common.studies)
@@ -362,15 +362,15 @@ PctStudiesSharedBenchmark,18.2,18.2,share of studies that use a public dataset a
 NComparisons,77,77,"transformer versus non-transformer comparisons (preferred metric, percent)",figure_data/rq1_comparisons.csv (rq1_comparisons.data)
 NComparisonStudies,67,67,studies with at least one comparison,figure_data/rq1_comparisons.csv (rq1_comparisons.data)
 PctComparisonStudies,50.8,50.8,share of studies with a comparison (67 of 132),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
-MedianDiffAll,1.1,$+1.1$,"median of the per-study differences, all studies (pp)",figure_data/rq1_comparisons.csv (rq1_comparisons.data)
-QOneDiffAll,-0.7,$-0.7$,first quartile of the per-study differences (pp),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
-QThreeDiffAll,3.5,$+3.5$,third quartile of the per-study differences (pp),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
-NUpAll,34,34,studies whose per-study difference is 'up' (tie: within 1 pp),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
-PctUpAll,50.7,50.7,share of the comparison studies whose per-study difference is 'up' (34 of 67),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
+MedianDiffAll,1.0,$+1.0$,"median of the per-study differences, all studies (pp)",figure_data/rq1_comparisons.csv (rq1_comparisons.data)
+QOneDiffAll,-0.9,$-0.9$,first quartile of the per-study differences (pp),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
+QThreeDiffAll,2.9,$+2.9$,third quartile of the per-study differences (pp),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
+NUpAll,33,33,studies whose per-study difference is 'up' (tie: within 1 pp),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
+PctUpAll,49.3,49.3,share of the comparison studies whose per-study difference is 'up' (33 of 67),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
 NTieAll,18,18,studies whose per-study difference is 'tie' (tie: within 1 pp),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
 PctTieAll,26.9,26.9,share of the comparison studies whose per-study difference is 'tie' (18 of 67),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
-NDownAll,15,15,studies whose per-study difference is 'down' (tie: within 1 pp),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
-PctDownAll,22.4,22.4,share of the comparison studies whose per-study difference is 'down' (15 of 67),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
+NDownAll,16,16,studies whose per-study difference is 'down' (tie: within 1 pp),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
+PctDownAll,23.9,23.9,share of the comparison studies whose per-study difference is 'down' (16 of 67),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
 NCmpStudiesFamHybrid,29,29,studies in RQ1 group cnn_transformer_hybrid,figure_data/rq1_summary.csv
 MedianDiffFamHybrid,1.1,$+1.1$,median per-study difference in group cnn_transformer_hybrid (pp),figure_data/rq1_summary.csv
 QOneDiffFamHybrid,-0.4,$-0.4$,first quartile in group cnn_transformer_hybrid (pp),figure_data/rq1_summary.csv
@@ -402,15 +402,15 @@ NTieFamHierViTWord,7,seven,studies in group hierarchical_vit whose difference is
 NDownFamHierViT,3,3,studies in group hierarchical_vit whose difference is 'down',figure_data/rq1_summary.csv
 NDownFamHierViTWord,3,three,studies in group hierarchical_vit whose difference is 'down' (in words),figure_data/rq1_summary.csv
 NCmpStudiesFamPureViT,12,12,studies in RQ1 group pure_vit,figure_data/rq1_summary.csv
-MedianDiffFamPureViT,1.2,$+1.2$,median per-study difference in group pure_vit (pp),figure_data/rq1_summary.csv
-QOneDiffFamPureViT,0.0,$+0.0$,first quartile in group pure_vit (pp),figure_data/rq1_summary.csv
-QThreeDiffFamPureViT,2.4,$+2.4$,third quartile in group pure_vit (pp),figure_data/rq1_summary.csv
-NUpFamPureViT,6,6,studies in group pure_vit whose difference is 'up',figure_data/rq1_summary.csv
-NUpFamPureViTWord,6,six,studies in group pure_vit whose difference is 'up' (in words),figure_data/rq1_summary.csv
+MedianDiffFamPureViT,0.6,$+0.6$,median per-study difference in group pure_vit (pp),figure_data/rq1_summary.csv
+QOneDiffFamPureViT,-1.0,$-1.0$,first quartile in group pure_vit (pp),figure_data/rq1_summary.csv
+QThreeDiffFamPureViT,1.9,$+1.9$,third quartile in group pure_vit (pp),figure_data/rq1_summary.csv
+NUpFamPureViT,5,5,studies in group pure_vit whose difference is 'up',figure_data/rq1_summary.csv
+NUpFamPureViTWord,5,five,studies in group pure_vit whose difference is 'up' (in words),figure_data/rq1_summary.csv
 NTieFamPureViT,4,4,studies in group pure_vit whose difference is 'tie',figure_data/rq1_summary.csv
 NTieFamPureViTWord,4,four,studies in group pure_vit whose difference is 'tie' (in words),figure_data/rq1_summary.csv
-NDownFamPureViT,2,2,studies in group pure_vit whose difference is 'down',figure_data/rq1_summary.csv
-NDownFamPureViTWord,2,two,studies in group pure_vit whose difference is 'down' (in words),figure_data/rq1_summary.csv
+NDownFamPureViT,3,3,studies in group pure_vit whose difference is 'down',figure_data/rq1_summary.csv
+NDownFamPureViTWord,3,three,studies in group pure_vit whose difference is 'down' (in words),figure_data/rq1_summary.csv
 NCmpStudiesFamVLM,2,2,studies in RQ1 group vision_language_model,figure_data/rq1_summary.csv
 NCmpStudiesFamVLMWord,2,two,studies in RQ1 group vision_language_model (in words),figure_data/rq1_summary.csv
 MedianDiffFamVLM,21.2,$+21.2$,median per-study difference in group vision_language_model (pp),figure_data/rq1_summary.csv
@@ -424,15 +424,15 @@ NDownFamVLM,0,0,studies in group vision_language_model whose difference is 'down
 NDownFamVLMWord,0,zero,studies in group vision_language_model whose difference is 'down' (in words),figure_data/rq1_summary.csv
 NCmpStudiesTaskThreeDStructureAndAttributes,10,10,studies in RQ1 group 3D structure and attributes,figure_data/rq1_summary.csv
 NCmpStudiesTaskThreeDStructureAndAttributesWord,10,ten,studies in RQ1 group 3D structure and attributes (in words),figure_data/rq1_summary.csv
-MedianDiffTaskThreeDStructureAndAttributes,3.3,$+3.3$,median per-study difference in group 3D structure and attributes (pp),figure_data/rq1_summary.csv
-QOneDiffTaskThreeDStructureAndAttributes,1.2,$+1.2$,first quartile in group 3D structure and attributes (pp),figure_data/rq1_summary.csv
+MedianDiffTaskThreeDStructureAndAttributes,1.9,$+1.9$,median per-study difference in group 3D structure and attributes (pp),figure_data/rq1_summary.csv
+QOneDiffTaskThreeDStructureAndAttributes,0.4,$+0.4$,first quartile in group 3D structure and attributes (pp),figure_data/rq1_summary.csv
 QThreeDiffTaskThreeDStructureAndAttributes,5.2,$+5.2$,third quartile in group 3D structure and attributes (pp),figure_data/rq1_summary.csv
-NUpTaskThreeDStructureAndAttributes,8,8,studies in group 3D structure and attributes whose difference is 'up',figure_data/rq1_summary.csv
-NUpTaskThreeDStructureAndAttributesWord,8,eight,studies in group 3D structure and attributes whose difference is 'up' (in words),figure_data/rq1_summary.csv
+NUpTaskThreeDStructureAndAttributes,7,7,studies in group 3D structure and attributes whose difference is 'up',figure_data/rq1_summary.csv
+NUpTaskThreeDStructureAndAttributesWord,7,seven,studies in group 3D structure and attributes whose difference is 'up' (in words),figure_data/rq1_summary.csv
 NTieTaskThreeDStructureAndAttributes,1,1,studies in group 3D structure and attributes whose difference is 'tie',figure_data/rq1_summary.csv
 NTieTaskThreeDStructureAndAttributesWord,1,one,studies in group 3D structure and attributes whose difference is 'tie' (in words),figure_data/rq1_summary.csv
-NDownTaskThreeDStructureAndAttributes,1,1,studies in group 3D structure and attributes whose difference is 'down',figure_data/rq1_summary.csv
-NDownTaskThreeDStructureAndAttributesWord,1,one,studies in group 3D structure and attributes whose difference is 'down' (in words),figure_data/rq1_summary.csv
+NDownTaskThreeDStructureAndAttributes,2,2,studies in group 3D structure and attributes whose difference is 'down',figure_data/rq1_summary.csv
+NDownTaskThreeDStructureAndAttributesWord,2,two,studies in group 3D structure and attributes whose difference is 'down' (in words),figure_data/rq1_summary.csv
 NCmpStudiesTaskCrownSegmentation,10,10,studies in RQ1 group Crown segmentation,figure_data/rq1_summary.csv
 NCmpStudiesTaskCrownSegmentationWord,10,ten,studies in RQ1 group Crown segmentation (in words),figure_data/rq1_summary.csv
 MedianDiffTaskCrownSegmentation,0.7,$+0.7$,median per-study difference in group Crown segmentation (pp),figure_data/rq1_summary.csv
@@ -473,28 +473,27 @@ NTieTaskSpeciesClassification,5,5,studies in group Species classification whose 
 NTieTaskSpeciesClassificationWord,5,five,studies in group Species classification whose difference is 'tie' (in words),figure_data/rq1_summary.csv
 NDownTaskSpeciesClassification,4,4,studies in group Species classification whose difference is 'down',figure_data/rq1_summary.csv
 NDownTaskSpeciesClassificationWord,4,four,studies in group Species classification whose difference is 'down' (in words),figure_data/rq1_summary.csv
-NCmpStudiesRoleBaselineOnly,28,28,studies in RQ1 group Baseline only,figure_data/rq1_summary.csv
-MedianDiffRoleBaselineOnly,-1.2,$-1.2$,median per-study difference in group Baseline only (pp),figure_data/rq1_summary.csv
-QOneDiffRoleBaselineOnly,-5.8,$-5.8$,first quartile in group Baseline only (pp),figure_data/rq1_summary.csv
+NCmpStudiesRoleBaselineOnly,29,29,studies in RQ1 group Baseline only,figure_data/rq1_summary.csv
+MedianDiffRoleBaselineOnly,-1.4,$-1.4$,median per-study difference in group Baseline only (pp),figure_data/rq1_summary.csv
+QOneDiffRoleBaselineOnly,-6.2,$-6.2$,first quartile in group Baseline only (pp),figure_data/rq1_summary.csv
 QThreeDiffRoleBaselineOnly,1.0,$+1.0$,third quartile in group Baseline only (pp),figure_data/rq1_summary.csv
 NUpRoleBaselineOnly,7,7,studies in group Baseline only whose difference is 'up',figure_data/rq1_summary.csv
 NUpRoleBaselineOnlyWord,7,seven,studies in group Baseline only whose difference is 'up' (in words),figure_data/rq1_summary.csv
 NTieRoleBaselineOnly,7,7,studies in group Baseline only whose difference is 'tie',figure_data/rq1_summary.csv
 NTieRoleBaselineOnlyWord,7,seven,studies in group Baseline only whose difference is 'tie' (in words),figure_data/rq1_summary.csv
-NDownRoleBaselineOnly,14,14,studies in group Baseline only whose difference is 'down',figure_data/rq1_summary.csv
-NCmpStudiesRoleProposed,40,40,studies in RQ1 group Proposed by the study,figure_data/rq1_summary.csv
+NDownRoleBaselineOnly,15,15,studies in group Baseline only whose difference is 'down',figure_data/rq1_summary.csv
+NCmpStudiesRoleProposed,39,39,studies in RQ1 group Proposed by the study,figure_data/rq1_summary.csv
 MedianDiffRoleProposed,1.9,$+1.9$,median per-study difference in group Proposed by the study (pp),figure_data/rq1_summary.csv
 QOneDiffRoleProposed,0.7,$+0.7$,first quartile in group Proposed by the study (pp),figure_data/rq1_summary.csv
-QThreeDiffRoleProposed,4.4,$+4.4$,third quartile in group Proposed by the study (pp),figure_data/rq1_summary.csv
-NUpRoleProposed,27,27,studies in group Proposed by the study whose difference is 'up',figure_data/rq1_summary.csv
+QThreeDiffRoleProposed,4.2,$+4.2$,third quartile in group Proposed by the study (pp),figure_data/rq1_summary.csv
+NUpRoleProposed,26,26,studies in group Proposed by the study whose difference is 'up',figure_data/rq1_summary.csv
 NTieRoleProposed,12,12,studies in group Proposed by the study whose difference is 'tie',figure_data/rq1_summary.csv
 NDownRoleProposed,1,1,studies in group Proposed by the study whose difference is 'down',figure_data/rq1_summary.csv
 NDownRoleProposedWord,1,one,studies in group Proposed by the study whose difference is 'down' (in words),figure_data/rq1_summary.csv
-MedianDiffMaxMainFam,1.2,$+1.2$,"largest median difference among hybrids, pure ViTs and hierarchical ViTs (pp)",figure_data/rq1_summary.csv
-NOutliersRQOne,9,9,RQ1 comparisons outside Tukey's fences,figure_data/rq1_outliers.csv
-NOutliersRQOneWord,9,nine,RQ1 comparisons outside Tukey's fences (in words),figure_data/rq1_outliers.csv
-FenceLowRQOne,-8.0,$-8.0$,lower Tukey fence of the RQ1 differences (pp),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
-FenceHighRQOne,11.2,$+11.2$,upper Tukey fence of the RQ1 differences (pp),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
+MedianDiffMaxMainFam,1.1,$+1.1$,"largest median difference among hybrids, pure ViTs and hierarchical ViTs (pp)",figure_data/rq1_summary.csv
+NOutliersRQOne,14,14,RQ1 comparisons outside Tukey's fences,figure_data/rq1_outliers.csv
+FenceLowRQOne,-6.7,$-6.7$,lower Tukey fence of the RQ1 differences (pp),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
+FenceHighRQOne,8.5,$+8.5$,upper Tukey fence of the RQ1 differences (pp),figure_data/rq1_comparisons.csv (rq1_comparisons.data)
 NTransferPairs,100,100,complete in-domain and out-of-domain pairs (percent metrics),figure_data/rq2_transfer.csv (rq2_transfer.data)
 NTransferStudies,21,21,studies with a complete transfer pair,figure_data/rq2_transfer.csv (rq2_transfer.data)
 PctTransferStudies,15.9,15.9,share of studies with a complete transfer pair (21 of 132),figure_data/rq2_transfer.csv (rq2_transfer.data)

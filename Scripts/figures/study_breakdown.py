@@ -1,4 +1,4 @@
-"""Table 3 of the manuscript: a study-by-study breakdown of a representative subset of the corpus (and, internally, of every
+"""Table 2 of the manuscript: a study-by-study breakdown of a representative subset of the corpus (and, internally, of every
 study).
 
 Selection of the subset (to be stated in the caption): studies are added one at a time, each time the one that represents the
@@ -7,7 +7,7 @@ go to a study with a transformer-versus-baseline comparison, then to more primar
 Studies are then added until every combination of architecture family with task, and of architecture family with sensor, that
 occurs in the corpus is represented.
 
-Writes generated/study_breakdown.tex (Table 3), and figure_data/study_breakdown.csv and study_breakdown_all.csv (every study;
+Writes generated/study_breakdown.tex (Table 2), and figure_data/study_breakdown.csv and study_breakdown_all.csv (every study;
 internal, with references to the extraction).
 """
 import re

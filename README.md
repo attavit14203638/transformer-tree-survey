@@ -16,7 +16,7 @@ Each study is listed once, under the architecture family of its principal transf
 | Jiang et al. (2025a) | [Apple tree architectural trait phenotyping with organ-level instance segmentation from point cloud](https://doi.org/10.1016/j.compag.2024.109708) |
 | Murray et al. (2025) | [Individual tree species prediction using airborne laser scanning data and derived point-cloud metrics within a dual-stream deep learning approach](https://doi.org/10.1016/j.jag.2025.104877) |
 | Neyns et al. (2025) | [Deep learning based mapping of bee-friendly trees through remote sensing: A novel approach to enhance pollinator conservation](https://doi.org/10.1016/j.ecoinf.2025.103288) |
-| Takhtkeshha et al. (2025a) | [3D Forest Semantic Segmentation Using Multispectral LiDAR and 3D Deep Learning](https://doi.org/10.1007/s41064-025-00369-4) |
+| Takhtkeshha et al. (2025a) | [3D forest semantic segmentation using multispectral LiDAR and 3D deep learning](https://arxiv.org/abs/2507.08025v1) |
 | Xu et al. (2025b) | [SK-TreePCN: Skeleton-Embedded Transformer Model for Point Cloud Completion of Individual Trees from Simulated to Real Data](https://doi.org/10.3390/rs17040656) |
 | Grondin et al. (2024) | [Leveraging Prompt-Based Segmentation Models and Large Dataset to Improve Detection of Trees](https://doi.org/10.21428/d82e957c.88589b5f) |
 | Huang et al. (2024) | [Tree Species Classification from UAV Canopy Images with Deep Learning Models](https://doi.org/10.3390/rs16203836) |
@@ -145,7 +145,7 @@ Each study is listed once, under the architecture family of its principal transf
 | Buchner et al. (2025) | [How precise is precise enough? Tree crown segmentation using high resolution close-up multispectral UAV images and its effect on NDVI accuracy in Fraxinus excelsior L. trees](https://doi.org/10.1007/s11676-025-01929-5) |
 | Chen et al. (2025a) | [A Two-Stage Segment-Then-Classify Strategy for Accurate Ginkgo Tree Identification from UAV Imagery](https://doi.org/10.3390/drones9110773) |
 | Chen et al. (2025c) | [Zero-Shot Tree Detection and Segmentation from Aerial Forest Imagery](https://doi.org/10.48550/ARXIV.2506.03114) |
-| He et al. (2025) | [Estimating the Diameter at Breast Height of Trees in a Forest from RGB](https://doi.org/10.48550/arXiv.2505.03093) |
+| He et al. (2025) | [Estimating the Diameter at Breast Height of Trees in a Forest With a Single 360° Camera](https://arxiv.org/abs/2505.03093v2) |
 | Hua et al. (2025) | [GDPGO-SAM: An Unsupervised Fine Segmentation of Desert Vegetation Driven by Grounding DINO Prompt Generation and Optimization Segment Anything Model](https://doi.org/10.3390/rs17040691) |
 | Jmal et al. (2025) | [Olive Tree Satellite Image Segmentation Based On SAM and Multi-Phase Refinement](https://doi.org/10.48550/ARXIV.2508.20954) |
 | Lungo Vaschetti et al. (2025) | [TreePseCo: Scaling Individual Tree Crown Segmentation using Large Vision Models](https://doi.org/10.5194/isprs-archives-XLVIII-M-7-2025-275-2025) |
@@ -177,7 +177,7 @@ Each study is listed once, under the architecture family of its principal transf
 
 See the [study registry](Literature_Extraction/Corpus/papers.csv) for inclusion decisions, the [extraction protocol](Literature_Extraction/Extraction/protocol.md) for how the evidence was recorded, and the [BibTeX bibliography](paper/bib/Systematic_Review.bib) for references.
 
-To rebuild the tables and figures, install the [pinned dependencies](requirements.txt) in a Python 3.11 or newer virtual environment with `python -m pip install -r requirements.txt`, then run [`python reproduce.py`](reproduce.py) from the repository root.
+To rebuild the generated tables, numbers and data figures, install the [pinned dependencies](requirements.txt) in a Python 3.12 or newer virtual environment with `python -m pip install -r requirements.txt`, then run [`python reproduce.py`](reproduce.py) from the repository root.
 
 ## Citation and licence
 

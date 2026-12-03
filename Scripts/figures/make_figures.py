@@ -11,7 +11,7 @@ import common
 from common import set_style
 
 FIGURES = ["prisma_flow", "timeline", "taxonomy", "overview", "geography", "rq1_comparisons", "rq2_transfer", "rq3_training",
-           "study_breakdown"]  # the last one writes Table 3
+           "study_breakdown"]  # the last one writes Table 2
 
 if __name__ == "__main__":
     set_style()

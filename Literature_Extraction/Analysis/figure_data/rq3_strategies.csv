@@ -79,7 +79,7 @@ P052,Sharifi et al. [110],hierarchical_vit,"transformer used, no comparable scor
 P053,Jmal et al. [69],foundation_model,proposed transformer,"multi-phase approach (SAM generator, tree row and column grid, SAM predictor refinement)",zero_shot,Zero-shot or few-shot
 P059,Lungo Vaschetti et al. [92],foundation_model,proposed transformer,TreePseCo,head_only,Head only (frozen backbone)
 P062,Chen et al. [44],foundation_model,best-scoring transformer (baseline only),"SAM2 (automatic mask generator, zero-shot)",zero_shot,Zero-shot or few-shot
-P063,Takhtkeshha et al. [115],pure_vit,proposed transformer,Point Transformer V3 (PTv3),not_reported,Not reported
+P063,Takhtkeshha et al. [115],pure_vit,best-scoring transformer (baseline only),Point Transformer V3 (PTv3),not_reported,Not reported
 P064,Rodrigues et al. [106],cnn_transformer_hybrid,best-scoring transformer (baseline only),Point Voxel Transformer (PVT),not_reported,Not reported
 P065,Hai et al. [61],pure_vit,proposed transformer,Trim-SegTransformer (proposed),not_reported,Not reported
 P066,Xi and Degenhardt [131],cnn_transformer_hybrid,proposed transformer,TreeisoNet (hands-off: 3D-SegFormer and 3D U-Net modules in sequence),not_reported,Not reported

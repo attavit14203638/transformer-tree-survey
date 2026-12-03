@@ -46,7 +46,7 @@ P058,dataset1,tree_species_is_p058,Tree Species Instance Segmentation Dataset (b
 P060,dataset1,own_p060_black_forest,"own UAV multispectral dataset, Black Forest near Freiburg",train_test,no,,1096.0
 P062,dataset1,neon_treeevaluation,NEON TreeEvaluation,test_only,yes,,30975.0
 P062,dataset2,detectree2_malaysia,"Detectree2 released data (Danum, Sepilok East, Sepilok West)",test_only,yes,,1000.0
-P063,dataset1,forestsemantic_ms,ForestSemantic-MS,train_test,yes,,
+P063,dataset1,espoonlahti_forest_ms_lidar,"forest MS-LiDAR benchmark dataset (Espoonlahti, Finland; four natural forest plots, 9,601,494 labelled points)",train_test,yes,,
 P072,dataset1,own_p072_beijing_plots,own iPhone image sequences of three plots (Beijing),test_only,on_request,,82.0
 P074,dataset1,own_p074_beijing_trunks,own smartphone images of 5192 trees (Beijing) with HMLS reference for 250 trees,train_test,no,,5192.0
 P076,dataset1,usgs_lidar_osm_8cities,USGS LiDAR and OpenStreetMap data for eight US cities (2012 to 2020),test_only,yes,,

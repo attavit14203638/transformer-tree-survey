@@ -45,12 +45,12 @@
 \newcommand{\NCrossCheckedCorrect}{200}  % sampled values found correct
 \newcommand{\NCrossCheckedFinal}{189}  % sampled values that belong to the final corpus
 \newcommand{\PctErrorBound}{1.6}  % one-sided 95% upper bound of the error rate, final corpus, 1 - 0.05^(1/n), in percent
-\newcommand{\NResults}{2{,}921}  % extracted results (values with model, dataset, metric and page)
-\newcommand{\NPrimaryResults}{1{,}316}  % results on the main test setting of each paper
+\newcommand{\NResults}{2{,}924}  % extracted results (values with model, dataset, metric and page)
+\newcommand{\NPrimaryResults}{1{,}312}  % results on the main test setting of each paper
 \newcommand{\NModels}{853}  % extracted models
 \newcommand{\NTransformerModels}{411}  % extracted transformer models
-\newcommand{\NValueChoices}{55}  % recorded choices between two values a paper prints for one result
-\newcommand{\NComparisonsAll}{131}  % transformer versus non-transformer comparisons recorded, all metrics
+\newcommand{\NValueChoices}{56}  % recorded choices between two values a paper prints for one result
+\newcommand{\NComparisonsAll}{130}  % transformer versus non-transformer comparisons recorded, all metrics
 \newcommand{\NTransferPairsAll}{184}  % transfer pairs recorded, complete or not, all metrics
 \newcommand{\NTransformerModelsSized}{126}  % transformer models with a reported parameter count (total or trainable)
 \newcommand{\PctTransformerModelsSized}{30.7}  % share of transformer models with a reported parameter count (126 of 411)
@@ -111,10 +111,10 @@
 \newcommand{\NFamVLMInMMXXIVWord}{two}  % studies of family Vision-language model published in 2024 (in words)
 \newcommand{\NFamVLMInMMXXV}{2}  % studies of family Vision-language model published in 2025
 \newcommand{\NFamVLMInMMXXVWord}{two}  % studies of family Vision-language model published in 2025 (in words)
-\newcommand{\NBasisProposed}{93}  % studies whose family comes from: proposed transformer
-\newcommand{\PctBasisProposed}{70.5}  % share of studies whose family comes from: proposed transformer (93 of 132)
-\newcommand{\NBasisBaseline}{29}  % studies whose family comes from: best-scoring transformer (baseline only)
-\newcommand{\PctBasisBaseline}{22.0}  % share of studies whose family comes from: best-scoring transformer (baseline only) (29 of 132)
+\newcommand{\NBasisProposed}{92}  % studies whose family comes from: proposed transformer
+\newcommand{\PctBasisProposed}{69.7}  % share of studies whose family comes from: proposed transformer (92 of 132)
+\newcommand{\NBasisBaseline}{30}  % studies whose family comes from: best-scoring transformer (baseline only)
+\newcommand{\PctBasisBaseline}{22.7}  % share of studies whose family comes from: best-scoring transformer (baseline only) (30 of 132)
 \newcommand{\NBasisUsed}{10}  % studies whose family comes from: transformer used, no comparable score
 \newcommand{\NBasisUsedWord}{ten}  % studies whose family comes from: transformer used, no comparable score (in words)
 \newcommand{\PctBasisUsed}{7.6}  % share of studies whose family comes from: transformer used, no comparable score (10 of 132)
@@ -363,15 +363,15 @@
 \newcommand{\NComparisons}{77}  % transformer versus non-transformer comparisons (preferred metric, percent)
 \newcommand{\NComparisonStudies}{67}  % studies with at least one comparison
 \newcommand{\PctComparisonStudies}{50.8}  % share of studies with a comparison (67 of 132)
-\newcommand{\MedianDiffAll}{$+1.1$}  % median of the per-study differences, all studies (pp)
-\newcommand{\QOneDiffAll}{$-0.7$}  % first quartile of the per-study differences (pp)
-\newcommand{\QThreeDiffAll}{$+3.5$}  % third quartile of the per-study differences (pp)
-\newcommand{\NUpAll}{34}  % studies whose per-study difference is 'up' (tie: within 1 pp)
-\newcommand{\PctUpAll}{50.7}  % share of the comparison studies whose per-study difference is 'up' (34 of 67)
+\newcommand{\MedianDiffAll}{$+1.0$}  % median of the per-study differences, all studies (pp)
+\newcommand{\QOneDiffAll}{$-0.9$}  % first quartile of the per-study differences (pp)
+\newcommand{\QThreeDiffAll}{$+2.9$}  % third quartile of the per-study differences (pp)
+\newcommand{\NUpAll}{33}  % studies whose per-study difference is 'up' (tie: within 1 pp)
+\newcommand{\PctUpAll}{49.3}  % share of the comparison studies whose per-study difference is 'up' (33 of 67)
 \newcommand{\NTieAll}{18}  % studies whose per-study difference is 'tie' (tie: within 1 pp)
 \newcommand{\PctTieAll}{26.9}  % share of the comparison studies whose per-study difference is 'tie' (18 of 67)
-\newcommand{\NDownAll}{15}  % studies whose per-study difference is 'down' (tie: within 1 pp)
-\newcommand{\PctDownAll}{22.4}  % share of the comparison studies whose per-study difference is 'down' (15 of 67)
+\newcommand{\NDownAll}{16}  % studies whose per-study difference is 'down' (tie: within 1 pp)
+\newcommand{\PctDownAll}{23.9}  % share of the comparison studies whose per-study difference is 'down' (16 of 67)
 \newcommand{\NCmpStudiesFamHybrid}{29}  % studies in RQ1 group cnn_transformer_hybrid
 \newcommand{\MedianDiffFamHybrid}{$+1.1$}  % median per-study difference in group cnn_transformer_hybrid (pp)
 \newcommand{\QOneDiffFamHybrid}{$-0.4$}  % first quartile in group cnn_transformer_hybrid (pp)
@@ -403,15 +403,15 @@
 \newcommand{\NDownFamHierViT}{3}  % studies in group hierarchical_vit whose difference is 'down'
 \newcommand{\NDownFamHierViTWord}{three}  % studies in group hierarchical_vit whose difference is 'down' (in words)
 \newcommand{\NCmpStudiesFamPureViT}{12}  % studies in RQ1 group pure_vit
-\newcommand{\MedianDiffFamPureViT}{$+1.2$}  % median per-study difference in group pure_vit (pp)
-\newcommand{\QOneDiffFamPureViT}{$+0.0$}  % first quartile in group pure_vit (pp)
-\newcommand{\QThreeDiffFamPureViT}{$+2.4$}  % third quartile in group pure_vit (pp)
-\newcommand{\NUpFamPureViT}{6}  % studies in group pure_vit whose difference is 'up'
-\newcommand{\NUpFamPureViTWord}{six}  % studies in group pure_vit whose difference is 'up' (in words)
+\newcommand{\MedianDiffFamPureViT}{$+0.6$}  % median per-study difference in group pure_vit (pp)
+\newcommand{\QOneDiffFamPureViT}{$-1.0$}  % first quartile in group pure_vit (pp)
+\newcommand{\QThreeDiffFamPureViT}{$+1.9$}  % third quartile in group pure_vit (pp)
+\newcommand{\NUpFamPureViT}{5}  % studies in group pure_vit whose difference is 'up'
+\newcommand{\NUpFamPureViTWord}{five}  % studies in group pure_vit whose difference is 'up' (in words)
 \newcommand{\NTieFamPureViT}{4}  % studies in group pure_vit whose difference is 'tie'
 \newcommand{\NTieFamPureViTWord}{four}  % studies in group pure_vit whose difference is 'tie' (in words)
-\newcommand{\NDownFamPureViT}{2}  % studies in group pure_vit whose difference is 'down'
-\newcommand{\NDownFamPureViTWord}{two}  % studies in group pure_vit whose difference is 'down' (in words)
+\newcommand{\NDownFamPureViT}{3}  % studies in group pure_vit whose difference is 'down'
+\newcommand{\NDownFamPureViTWord}{three}  % studies in group pure_vit whose difference is 'down' (in words)
 \newcommand{\NCmpStudiesFamVLM}{2}  % studies in RQ1 group vision_language_model
 \newcommand{\NCmpStudiesFamVLMWord}{two}  % studies in RQ1 group vision_language_model (in words)
 \newcommand{\MedianDiffFamVLM}{$+21.2$}  % median per-study difference in group vision_language_model (pp)
@@ -425,15 +425,15 @@
 \newcommand{\NDownFamVLMWord}{zero}  % studies in group vision_language_model whose difference is 'down' (in words)
 \newcommand{\NCmpStudiesTaskThreeDStructureAndAttributes}{10}  % studies in RQ1 group 3D structure and attributes
 \newcommand{\NCmpStudiesTaskThreeDStructureAndAttributesWord}{ten}  % studies in RQ1 group 3D structure and attributes (in words)
-\newcommand{\MedianDiffTaskThreeDStructureAndAttributes}{$+3.3$}  % median per-study difference in group 3D structure and attributes (pp)
-\newcommand{\QOneDiffTaskThreeDStructureAndAttributes}{$+1.2$}  % first quartile in group 3D structure and attributes (pp)
+\newcommand{\MedianDiffTaskThreeDStructureAndAttributes}{$+1.9$}  % median per-study difference in group 3D structure and attributes (pp)
+\newcommand{\QOneDiffTaskThreeDStructureAndAttributes}{$+0.4$}  % first quartile in group 3D structure and attributes (pp)
 \newcommand{\QThreeDiffTaskThreeDStructureAndAttributes}{$+5.2$}  % third quartile in group 3D structure and attributes (pp)
-\newcommand{\NUpTaskThreeDStructureAndAttributes}{8}  % studies in group 3D structure and attributes whose difference is 'up'
-\newcommand{\NUpTaskThreeDStructureAndAttributesWord}{eight}  % studies in group 3D structure and attributes whose difference is 'up' (in words)
+\newcommand{\NUpTaskThreeDStructureAndAttributes}{7}  % studies in group 3D structure and attributes whose difference is 'up'
+\newcommand{\NUpTaskThreeDStructureAndAttributesWord}{seven}  % studies in group 3D structure and attributes whose difference is 'up' (in words)
 \newcommand{\NTieTaskThreeDStructureAndAttributes}{1}  % studies in group 3D structure and attributes whose difference is 'tie'
 \newcommand{\NTieTaskThreeDStructureAndAttributesWord}{one}  % studies in group 3D structure and attributes whose difference is 'tie' (in words)
-\newcommand{\NDownTaskThreeDStructureAndAttributes}{1}  % studies in group 3D structure and attributes whose difference is 'down'
-\newcommand{\NDownTaskThreeDStructureAndAttributesWord}{one}  % studies in group 3D structure and attributes whose difference is 'down' (in words)
+\newcommand{\NDownTaskThreeDStructureAndAttributes}{2}  % studies in group 3D structure and attributes whose difference is 'down'
+\newcommand{\NDownTaskThreeDStructureAndAttributesWord}{two}  % studies in group 3D structure and attributes whose difference is 'down' (in words)
 \newcommand{\NCmpStudiesTaskCrownSegmentation}{10}  % studies in RQ1 group Crown segmentation
 \newcommand{\NCmpStudiesTaskCrownSegmentationWord}{ten}  % studies in RQ1 group Crown segmentation (in words)
 \newcommand{\MedianDiffTaskCrownSegmentation}{$+0.7$}  % median per-study difference in group Crown segmentation (pp)
@@ -474,28 +474,27 @@
 \newcommand{\NTieTaskSpeciesClassificationWord}{five}  % studies in group Species classification whose difference is 'tie' (in words)
 \newcommand{\NDownTaskSpeciesClassification}{4}  % studies in group Species classification whose difference is 'down'
 \newcommand{\NDownTaskSpeciesClassificationWord}{four}  % studies in group Species classification whose difference is 'down' (in words)
-\newcommand{\NCmpStudiesRoleBaselineOnly}{28}  % studies in RQ1 group Baseline only
-\newcommand{\MedianDiffRoleBaselineOnly}{$-1.2$}  % median per-study difference in group Baseline only (pp)
-\newcommand{\QOneDiffRoleBaselineOnly}{$-5.8$}  % first quartile in group Baseline only (pp)
+\newcommand{\NCmpStudiesRoleBaselineOnly}{29}  % studies in RQ1 group Baseline only
+\newcommand{\MedianDiffRoleBaselineOnly}{$-1.4$}  % median per-study difference in group Baseline only (pp)
+\newcommand{\QOneDiffRoleBaselineOnly}{$-6.2$}  % first quartile in group Baseline only (pp)
 \newcommand{\QThreeDiffRoleBaselineOnly}{$+1.0$}  % third quartile in group Baseline only (pp)
 \newcommand{\NUpRoleBaselineOnly}{7}  % studies in group Baseline only whose difference is 'up'
 \newcommand{\NUpRoleBaselineOnlyWord}{seven}  % studies in group Baseline only whose difference is 'up' (in words)
 \newcommand{\NTieRoleBaselineOnly}{7}  % studies in group Baseline only whose difference is 'tie'
 \newcommand{\NTieRoleBaselineOnlyWord}{seven}  % studies in group Baseline only whose difference is 'tie' (in words)
-\newcommand{\NDownRoleBaselineOnly}{14}  % studies in group Baseline only whose difference is 'down'
-\newcommand{\NCmpStudiesRoleProposed}{40}  % studies in RQ1 group Proposed by the study
+\newcommand{\NDownRoleBaselineOnly}{15}  % studies in group Baseline only whose difference is 'down'
+\newcommand{\NCmpStudiesRoleProposed}{39}  % studies in RQ1 group Proposed by the study
 \newcommand{\MedianDiffRoleProposed}{$+1.9$}  % median per-study difference in group Proposed by the study (pp)
 \newcommand{\QOneDiffRoleProposed}{$+0.7$}  % first quartile in group Proposed by the study (pp)
-\newcommand{\QThreeDiffRoleProposed}{$+4.4$}  % third quartile in group Proposed by the study (pp)
-\newcommand{\NUpRoleProposed}{27}  % studies in group Proposed by the study whose difference is 'up'
+\newcommand{\QThreeDiffRoleProposed}{$+4.2$}  % third quartile in group Proposed by the study (pp)
+\newcommand{\NUpRoleProposed}{26}  % studies in group Proposed by the study whose difference is 'up'
 \newcommand{\NTieRoleProposed}{12}  % studies in group Proposed by the study whose difference is 'tie'
 \newcommand{\NDownRoleProposed}{1}  % studies in group Proposed by the study whose difference is 'down'
 \newcommand{\NDownRoleProposedWord}{one}  % studies in group Proposed by the study whose difference is 'down' (in words)
-\newcommand{\MedianDiffMaxMainFam}{$+1.2$}  % largest median difference among hybrids, pure ViTs and hierarchical ViTs (pp)
-\newcommand{\NOutliersRQOne}{9}  % RQ1 comparisons outside Tukey's fences
-\newcommand{\NOutliersRQOneWord}{nine}  % RQ1 comparisons outside Tukey's fences (in words)
-\newcommand{\FenceLowRQOne}{$-8.0$}  % lower Tukey fence of the RQ1 differences (pp)
-\newcommand{\FenceHighRQOne}{$+11.2$}  % upper Tukey fence of the RQ1 differences (pp)
+\newcommand{\MedianDiffMaxMainFam}{$+1.1$}  % largest median difference among hybrids, pure ViTs and hierarchical ViTs (pp)
+\newcommand{\NOutliersRQOne}{14}  % RQ1 comparisons outside Tukey's fences
+\newcommand{\FenceLowRQOne}{$-6.7$}  % lower Tukey fence of the RQ1 differences (pp)
+\newcommand{\FenceHighRQOne}{$+8.5$}  % upper Tukey fence of the RQ1 differences (pp)
 \newcommand{\NTransferPairs}{100}  % complete in-domain and out-of-domain pairs (percent metrics)
 \newcommand{\NTransferStudies}{21}  % studies with a complete transfer pair
 \newcommand{\PctTransferStudies}{15.9}  % share of studies with a complete transfer pair (21 of 132)

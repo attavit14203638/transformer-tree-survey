@@ -1,11 +1,13 @@
-"""Reproduce every number, table and figure of the review from the extraction data.
+"""Reproduce the generated numbers, generated tables and eight data figures of the review from the released workbooks and screening log.
 
-  python reproduce.py           rebuild all outputs, then check the data outputs against reproduce_manifest.json
-  python reproduce.py --check   only check the current outputs against the manifest
+  python reproduce.py           rebuild all generated outputs, then check the 40 data outputs against reproduce_manifest.json
+  python reproduce.py --check   only check the current data outputs against the manifest
 
 Steps: compile the batch workbooks (Scripts/extraction/compile.py); recompute the PRISMA counts and the screening agreement
-from the screening log (Scripts/search/screening.py prisma, kappa); rebuild the figures, figure data and tables
-(Scripts/figures/make_figures.py --submission --numbered); regenerate every number (Scripts/figures/manuscript_numbers.py).
+from the screening log (Scripts/search/screening.py prisma, kappa); rebuild the eight data figures, figure data and Table 2
+(Scripts/figures/make_figures.py --submission --numbered); regenerate the manuscript numbers, Tables 3 to 4 and Appendix A
+search strings (Scripts/figures/manuscript_numbers.py). Table 1 is curated in the manuscript, and the three conceptual
+illustrations (survey_summary.jpg, annotation_task_sensor.jpg, architecture_summary.jpg) are distributed as final assets.
 """
 import hashlib
 import json

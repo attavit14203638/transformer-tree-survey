@@ -354,11 +354,24 @@ def points_panel(ax, df, group, order, ticklabels, value, ylim, box_colour=None,
         xs = i + rng.uniform(-0.23, 0.23, len(pts))
         out_ = pts[pts.outlier] if label_outliers else pts.iloc[0:0]
         named = set(out_.loc[out_[value].abs().sort_values(ascending=False).index].drop_duplicates("study").index)
+        placed = []
         for x, (ix, p) in zip(xs, pts.iterrows()):
             ax.scatter(x, min(max(p[value], ylim[0] + 1), ylim[1] - 1), s=40, marker=marker_of(p), color=COLOR.get(p["colour_key"], GREY),
                        edgecolor="white", linewidth=0.6, alpha=0.92, zorder=5)
             if ix in named:
-                ax.annotate(p["label"], (x, p[value]), xytext=(6, 0), textcoords="offset points", fontsize=7, color=INK, va="center")
+                placed.append((x, p[value], p["label"]))
+        placed.sort(key=lambda t: t[1])
+        min_dy = 0.032 * (ylim[1] - ylim[0])
+        for k, (x, y, lab) in enumerate(placed):
+            close = [j for j, (xj, yj, _) in enumerate(placed) if j != k and abs(y - yj) < min_dy]
+            if close and x < min(placed[j][0] for j in close) - 0.08:
+                dx, dy, ha = -6, -2, "right"
+            elif close:
+                dy = -3.5 if any(placed[j][1] > y for j in close) else 3.5
+                dx, ha = 6, "left"
+            else:
+                dx, dy, ha = 6, 0, "left"
+            ax.annotate(lab, (x, y), xytext=(dx, dy), textcoords="offset points", fontsize=7, color=INK, va="center", ha=ha)
         ax.text(i, ylim[1] - 1.5, f"n = {s.studies}\nmedian {s['median']:+.1f}\n↑{s.up}  ={s.tie}  ↓{s.down}", ha="center", va="top",
                 fontsize=7.8, color=INK, bbox=dict(boxstyle="round,pad=0.3", fc="white", ec=bc, lw=0.9))
     ax.axhline(0, color=INK, ls="--", lw=0.9, zorder=1)
